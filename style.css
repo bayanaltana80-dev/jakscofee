@@ -1,0 +1,32 @@
+body{color:#330000;
+   background-color: #ffffcc;
+   font-family: Verdana, Geneva, Tahoma, sans-serif;}
+
+header, footer {background-color: #ccaa66;
+        text-align: center;
+        
+
+            }
+
+header { border-bottom: 2px double #000000;
+           border-top: 2px solid #000000;}
+
+footer{border-top: 2px double #000000;
+     border-bottom: 2px double #000000; }
+
+#leftcolumn{float:left;
+      width:150px;
+      padding-top:10px;
+    background-color:#E8D882;}
+
+#rightcolumn{background-color: #f1e8b0;
+        margin-left:150px;
+        padding:10px;}
+
+.navbar a{text-decoration:none;
+       margin: 15px;
+       display:block;
+       background-color: #E8D882;}
+
+.floatright{padding-left:40px;
+        float:right;}
